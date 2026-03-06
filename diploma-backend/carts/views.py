@@ -24,6 +24,7 @@ from .serializers import (
 
 # Create your views here.
 class BasketView(APIView):
+    # Для анонимных пользователей используем сессию (session_key)
     def get_cart(self, request):
         if request.user.is_authenticated:
             cart, _ = Cart.objects.get_or_create(user=request.user)

@@ -14,18 +14,19 @@ from .serializers import UserSerializer
 
 class SignInView(APIView):
     def post(self, request):
-        # Получаем данные из тела запроса (фронтенд отправляет JSON)
+        # Пытаемся получить данные из тела запроса (JSON)
         try:
             data = json.loads(request.body)
         except:
-            data = request.data  # fallback для form-data
+            data = request.data
 
         username = data.get("username")
         password = data.get("password")
         user = authenticate(request, username=username, password=password)
         if user:
             login(request, user)
-            return Response({"status": "ok"})
+            serializer = UserSerializer(user)
+            return Response(serializer.data)
         return Response(
             {"error": "Invalid credentials"}, status=status.HTTP_401_UNAUTHORIZED
         )

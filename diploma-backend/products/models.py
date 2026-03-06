@@ -17,6 +17,10 @@ class Category(models.Model):
         blank=True,
         related_name="subcategories",
     )
+    is_active = models.BooleanField(default=True)
+    is_featured = models.BooleanField(
+        default=False, help_text="Отображать на главной как избранную категорию"
+    )
 
     class Meta:
         verbose_name_plural = "Categories"
@@ -41,6 +45,10 @@ class Product(models.Model):
     is_popular = models.BooleanField(default=False)
     purchases_count = models.PositiveIntegerField(default=0)
     rating = models.DecimalField(max_digits=3, decimal_places=2, default=0)
+    is_active = models.BooleanField(default=True)
+    sort_index = models.PositiveIntegerField(
+        default=0, help_text="Индекс для сортировки в топ-товарах (меньше = выше)"
+    )
 
     def __str__(self):
         return self.title

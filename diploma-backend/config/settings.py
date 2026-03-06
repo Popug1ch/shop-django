@@ -43,10 +43,11 @@ INSTALLED_APPS = [
     "drf_spectacular",
     "corsheaders",
     "users",
-    "products",
+    "products.apps.ProductsConfig",
     "orders",
     "carts",
     "payment",
+    "django_cleanup.apps.CleanupConfig",
     "frontend",
 ]
 

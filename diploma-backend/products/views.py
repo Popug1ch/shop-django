@@ -176,7 +176,9 @@ class CatalogView(generics.ListAPIView):
 
 class PopularProductsView(generics.ListAPIView):
     serializer_class = ProductShortSerializer
-    queryset = Product.objects.filter(is_popular=True).order_by("-purchases_count")[:8]
+    queryset = Product.objects.filter(is_popular=True).order_by(
+        "sort_index", "-purchases_count"
+    )[:8]
     pagination_class = None
 
 

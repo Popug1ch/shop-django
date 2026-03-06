@@ -42,6 +42,7 @@ class Order(models.Model):
     address = models.TextField()
     payment_status = models.CharField(max_length=20, default="pending")
     error_message = models.TextField(blank=True)
+    is_active = models.BooleanField(default=True)
 
 
 class OrderItem(models.Model):

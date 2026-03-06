@@ -33,10 +33,11 @@ class SpecificationSerializer(serializers.ModelSerializer):
 class CatalogItemSerializer(serializers.ModelSerializer):
     image = serializers.SerializerMethodField()
     subcategories = serializers.SerializerMethodField()
+    is_featured = serializers.BooleanField(read_only=True)
 
     class Meta:
         model = Category
-        fields = ["id", "title", "image", "subcategories"]
+        fields = ["id", "title", "image", "subcategories", "is_featured"]
 
     def get_image(self, obj):
         if obj.image:
