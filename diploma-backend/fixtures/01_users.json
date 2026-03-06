@@ -1,0 +1,122 @@
+[
+  {
+    "model": "users.user",
+    "pk": 1,
+    "fields": {
+      "password": "pbkdf2_sha256$600000$Zuws3uFWONTKaDHiyFSAZY$1hQs+3VYQ0rTaYF4yNvRqCv/o5fwW9+8Vwr0ayA8O/o=",
+      "last_login": null,
+      "is_superuser": true,
+      "username": "admin",
+      "first_name": "Администратор",
+      "last_name": "Системы",
+      "email": "admin@example.com",
+      "is_staff": true,
+      "is_active": true,
+      "date_joined": "2026-02-25T14:20:29.531Z",
+      "phone": "+79991234567",
+      "avatar": "",
+      "groups": [],
+      "user_permissions": []
+    }
+  },
+  {
+    "model": "users.user",
+    "pk": 2,
+    "fields": {
+      "password": "pbkdf2_sha256$600000$ugM9UyenauyAEJLJZjfaIx$m1DG+LPrhfd2MHo57TGdyj05EuQe6ZMXRnnVpg1upAo=",
+      "last_login": null,
+      "is_superuser": false,
+      "username": "ivanov",
+      "first_name": "Иван",
+      "last_name": "Иванов",
+      "email": "ivanov@example.com",
+      "is_staff": false,
+      "is_active": true,
+      "date_joined": "2026-02-25T14:20:29.700Z",
+      "phone": "+79161234567",
+      "avatar": "",
+      "groups": [],
+      "user_permissions": []
+    }
+  },
+  {
+    "model": "users.user",
+    "pk": 3,
+    "fields": {
+      "password": "pbkdf2_sha256$600000$CYhl7tPQ0DlfFQQ4W1VI8d$jy76a9wnVGApgy4pAt7JctdYJLr0eqtGySyGQCgGra4=",
+      "last_login": null,
+      "is_superuser": false,
+      "username": "petrova",
+      "first_name": "Елена",
+      "last_name": "Петрова",
+      "email": "petrova@example.com",
+      "is_staff": false,
+      "is_active": true,
+      "date_joined": "2026-02-25T14:20:29.874Z",
+      "phone": "+79262345678",
+      "avatar": "",
+      "groups": [],
+      "user_permissions": []
+    }
+  },
+  {
+    "model": "users.user",
+    "pk": 4,
+    "fields": {
+      "password": "pbkdf2_sha256$600000$IfQwoNs4mesHi4MnYKJ1bO$8vgZhU33WztaA53buuyUmOudkaTZYa9X4TBxv9uxk1c=",
+      "last_login": null,
+      "is_superuser": false,
+      "username": "sidorov",
+      "first_name": "Петр",
+      "last_name": "Сидоров",
+      "email": "sidorov@example.com",
+      "is_staff": false,
+      "is_active": true,
+      "date_joined": "2026-02-25T14:20:30.033Z",
+      "phone": "+79033456789",
+      "avatar": "",
+      "groups": [],
+      "user_permissions": []
+    }
+  },
+  {
+    "model": "users.user",
+    "pk": 5,
+    "fields": {
+      "password": "pbkdf2_sha256$600000$m0gQPa97jmEl3AQvlVsCGG$STynjZS+y070HMtNinPcCVfLRJ285DFU68gvS63VGJY=",
+      "last_login": null,
+      "is_superuser": false,
+      "username": "smirnova",
+      "first_name": "Анна",
+      "last_name": "Смирнова",
+      "email": "smirnova@example.com",
+      "is_staff": false,
+      "is_active": true,
+      "date_joined": "2026-02-25T14:20:30.194Z",
+      "phone": "+79523456789",
+      "avatar": "",
+      "groups": [],
+      "user_permissions": []
+    }
+  },
+  {
+    "model": "users.user",
+    "pk": 6,
+    "fields": {
+      "password": "pbkdf2_sha256$600000$abc123def456ghi789jkl$1234567890abcdef1234567890abcdef1234567890abcdef1234567890abcdef",
+      "last_login": null,
+      "is_superuser": false,
+      "username": "kuznetsov",
+      "first_name": "Дмитрий",
+      "last_name": "Кузнецов",
+      "email": "kuznetsov@example.com",
+      "is_staff": false,
+      "is_active": true,
+      "date_joined": "2026-02-26T10:00:00.000Z",
+      "phone": "+79134567890",
+      "avatar": "",
+      "groups": [],
+      "user_permissions": []
+    }
+  }
+]

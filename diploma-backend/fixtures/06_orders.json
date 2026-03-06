@@ -1,0 +1,116 @@
+[
+  {
+    "model": "orders.order",
+    "pk": 1,
+    "fields": {
+      "user": 2,
+      "createdAt": "2026-03-01T12:00:00Z",
+      "fullName": "Иван Иванов",
+      "email": "ivanov@example.com",
+      "phone": "+79161234567",
+      "deliveryType": "free",
+      "paymentType": "online",
+      "totalCost": "55000.00",
+      "status": "paid",
+      "city": "Москва",
+      "address": "ул. Ленина, д. 10, кв. 5",
+      "payment_status": "success",
+      "error_message": ""
+    }
+  },
+  {
+    "model": "orders.order",
+    "pk": 2,
+    "fields": {
+      "user": 2,
+      "createdAt": "2026-03-02T15:30:00Z",
+      "fullName": "Иван Иванов",
+      "email": "ivanov@example.com",
+      "phone": "+79161234567",
+      "deliveryType": "express",
+      "paymentType": "random",
+      "totalCost": "35000.00",
+      "status": "pending",
+      "city": "Москва",
+      "address": "ул. Ленина, д. 10, кв. 5",
+      "payment_status": "pending",
+      "error_message": ""
+    }
+  },
+  {
+    "model": "orders.order",
+    "pk": 3,
+    "fields": {
+      "user": 3,
+      "createdAt": "2026-03-02T18:45:00Z",
+      "fullName": "Елена Петрова",
+      "email": "petrova@example.com",
+      "phone": "+79262345678",
+      "deliveryType": "free",
+      "paymentType": "online",
+      "totalCost": "7500.00",
+      "status": "paid",
+      "city": "Санкт-Петербург",
+      "address": "пр. Невский, д. 20, кв. 15",
+      "payment_status": "success",
+      "error_message": ""
+    }
+  },
+  {
+    "model": "orders.order",
+    "pk": 4,
+    "fields": {
+      "user": 4,
+      "createdAt": "2026-03-03T10:15:00Z",
+      "fullName": "Петр Сидоров",
+      "email": "sidorov@example.com",
+      "phone": "+79033456789",
+      "deliveryType": "express",
+      "paymentType": "online",
+      "totalCost": "105000.00",
+      "status": "cancelled",
+      "city": "Екатеринбург",
+      "address": "ул. Малышева, д. 5",
+      "payment_status": "failed",
+      "error_message": "Ошибка оплаты: недостаточно средств"
+    }
+  },
+  {
+    "model": "orders.order",
+    "pk": 5,
+    "fields": {
+      "user": 5,
+      "createdAt": "2026-03-03T14:20:00Z",
+      "fullName": "Анна Смирнова",
+      "email": "smirnova@example.com",
+      "phone": "+79523456789",
+      "deliveryType": "free",
+      "paymentType": "online",
+      "totalCost": "5000.00",
+      "status": "paid",
+      "city": "Казань",
+      "address": "ул. Баумана, д. 12",
+      "payment_status": "success",
+      "error_message": ""
+    }
+  },
+  {
+    "model": "orders.order",
+    "pk": 6,
+    "fields": {
+      "user": 6,
+      "createdAt": "2026-03-04T09:30:00Z",
+      "fullName": "Дмитрий Кузнецов",
+      "email": "kuznetsov@example.com",
+      "phone": "+79134567890",
+      "deliveryType": "express",
+      "paymentType": "random",
+      "totalCost": "30000.00",
+      "status": "paid",
+      "city": "Новосибирск",
+      "address": "ул. Красный проспект, д. 30",
+      "payment_status": "success",
+      "error_message": ""
+    }
+  }
+]

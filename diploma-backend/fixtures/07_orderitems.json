@@ -1,0 +1,102 @@
+[
+  {
+    "model": "orders.orderitem",
+    "pk": 1,
+    "fields": {
+      "order": 1,
+      "product": 1,
+      "quantity": 1,
+      "price": "50000.00"
+    }
+  },
+  {
+    "model": "orders.orderitem",
+    "pk": 2,
+    "fields": {
+      "order": 1,
+      "product": 3,
+      "quantity": 1,
+      "price": "5000.00"
+    }
+  },
+  {
+    "model": "orders.orderitem",
+    "pk": 3,
+    "fields": {
+      "order": 2,
+      "product": 2,
+      "quantity": 1,
+      "price": "30000.00"
+    }
+  },
+  {
+    "model": "orders.orderitem",
+    "pk": 4,
+    "fields": {
+      "order": 2,
+      "product": 5,
+      "quantity": 2,
+      "price": "25000.00"
+    }
+  },
+  {
+    "model": "orders.orderitem",
+    "pk": 5,
+    "fields": {
+      "order": 3,
+      "product": 3,
+      "quantity": 1,
+      "price": "5000.00"
+    }
+  },
+  {
+    "model": "orders.orderitem",
+    "pk": 6,
+    "fields": {
+      "order": 3,
+      "product": 7,
+      "quantity": 1,
+      "price": "15000.00"
+    }
+  },
+  {
+    "model": "orders.orderitem",
+    "pk": 7,
+    "fields": {
+      "order": 4,
+      "product": 6,
+      "quantity": 1,
+      "price": "35000.00"
+    }
+  },
+  {
+    "model": "orders.orderitem",
+    "pk": 8,
+    "fields": {
+      "order": 4,
+      "product": 9,
+      "quantity": 1,
+      "price": "80000.00"
+    }
+  },
+  {
+    "model": "orders.orderitem",
+    "pk": 9,
+    "fields": {
+      "order": 5,
+      "product": 3,
+      "quantity": 1,
+      "price": "5000.00"
+    }
+  },
+  {
+    "model": "orders.orderitem",
+    "pk": 10,
+    "fields": {
+      "order": 6,
+      "product": 2,
+      "quantity": 1,
+      "price": "30000.00"
+    }
+  }
+]

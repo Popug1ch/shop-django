@@ -1,0 +1,192 @@
+[
+  {
+    "model": "products.product",
+    "pk": 1,
+    "fields": {
+      "category": 9,
+      "price": "50000.00",
+      "count": 10,
+      "date": "2026-02-25T14:20:30.493Z",
+      "title": "Ноутбук ASUS ROG Strix G15",
+      "discount": "5.00",
+      "description": "Игровой ноутбук с процессором AMD Ryzen 9 и видеокартой RTX 3070",
+      "fullDescription": "Подробное описание ноутбука ASUS ROG Strix G15: экран 15.6 дюймов, 16 ГБ RAM, SSD 512 ГБ, Windows 11.",
+      "freeDelivery": true,
+      "is_limited": false,
+      "is_popular": true,
+      "purchases_count": 120,
+      "rating": "4.70"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 2,
+    "fields": {
+      "category": 12,
+      "price": "30000.00",
+      "count": 20,
+      "date": "2026-02-25T14:20:30.508Z",
+      "title": "Смартфон Samsung Galaxy S24",
+      "discount": "10.00",
+      "description": "Современный смартфон с отличной камерой и AMOLED-экраном",
+      "fullDescription": "Samsung Galaxy S24: 8 ГБ RAM, 256 ГБ памяти, тройная камера 50 МП, 5G, Android 14.",
+      "freeDelivery": true,
+      "is_limited": true,
+      "is_popular": true,
+      "purchases_count": 250,
+      "rating": "4.80"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 3,
+    "fields": {
+      "category": 15,
+      "price": "5000.00",
+      "count": 50,
+      "date": "2026-02-25T14:20:30.528Z",
+      "title": "Наушники Sony WH-1000XM5",
+      "discount": "15.00",
+      "description": "Беспроводные наушники с активным шумоподавлением",
+      "fullDescription": "Sony WH-1000XM5: 30 часов работы, быстрая зарядка, Hi-Res Audio.",
+      "freeDelivery": true,
+      "is_limited": false,
+      "is_popular": true,
+      "purchases_count": 180,
+      "rating": "4.90"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 4,
+    "fields": {
+      "category": 13,
+      "price": "40000.00",
+      "count": 15,
+      "date": "2026-02-25T14:20:30.539Z",
+      "title": "Планшет iPad Pro 12.9",
+      "discount": "0.00",
+      "description": "Мощный планшет для работы и творчества",
+      "fullDescription": "iPad Pro 12.9: M2, 256 ГБ, Liquid Retina XDR, поддержка Apple Pencil.",
+      "freeDelivery": true,
+      "is_limited": false,
+      "is_popular": true,
+      "purchases_count": 95,
+      "rating": "4.75"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 5,
+    "fields": {
+      "category": 13,
+      "price": "25000.00",
+      "count": 30,
+      "date": "2026-02-25T14:20:30.563Z",
+      "title": "Умные часы Apple Watch Series 9",
+      "discount": "5.00",
+      "description": "Умные часы для активного образа жизни, GPS, пульсометр",
+      "fullDescription": "Apple Watch Series 9: Always-On Retina, кислород в крови, тренировки.",
+      "freeDelivery": false,
+      "is_limited": true,
+      "is_popular": false,
+      "purchases_count": 70,
+      "rating": "4.60"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 6,
+    "fields": {
+      "category": 6,
+      "price": "35000.00",
+      "count": 8,
+      "date": "2026-02-26T10:00:00.000Z",
+      "title": "Телевизор LG OLED C3 55'",
+      "discount": "12.00",
+      "description": "OLED-телевизор с идеальным черным цветом и Dolby Vision",
+      "fullDescription": "LG OLED C3: 4K, 120 Гц, Smart TV webOS, Game Optimizer.",
+      "freeDelivery": true,
+      "is_limited": false,
+      "is_popular": true,
+      "purchases_count": 45,
+      "rating": "4.85"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 7,
+    "fields": {
+      "category": 16,
+      "price": "15000.00",
+      "count": 40,
+      "date": "2026-02-26T11:00:00.000Z",
+      "title": "Портативная колонка JBL Charge 5",
+      "discount": "8.00",
+      "description": "Водонепроницаемая колонка с мощным звуком",
+      "fullDescription": "JBL Charge 5: 20 часов работы, USB-зарядка для устройств.",
+      "freeDelivery": true,
+      "is_limited": false,
+      "is_popular": true,
+      "purchases_count": 210,
+      "rating": "4.70"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 8,
+    "fields": {
+      "category": 11,
+      "price": "20000.00",
+      "count": 12,
+      "date": "2026-02-26T12:00:00.000Z",
+      "title": "Монитор Acer Nitro VG270K",
+      "discount": "5.00",
+      "description": "4K монитор для игр и работы",
+      "fullDescription": "Acer Nitro VG270K: 27 дюймов, IPS, 60 Гц, FreeSync.",
+      "freeDelivery": true,
+      "is_limited": false,
+      "is_popular": false,
+      "purchases_count": 30,
+      "rating": "4.50"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 9,
+    "fields": {
+      "category": 10,
+      "price": "80000.00",
+      "count": 5,
+      "date": "2026-02-26T13:00:00.000Z",
+      "title": "Игровой ПК HyperPC Titan",
+      "discount": "0.00",
+      "description": "Мощный игровой компьютер с RTX 4080",
+      "fullDescription": "HyperPC Titan: Intel i9, 32 ГБ RAM, 1 ТБ SSD, RTX 4080.",
+      "freeDelivery": true,
+      "is_limited": true,
+      "is_popular": true,
+      "purchases_count": 15,
+      "rating": "4.95"
+    }
+  },
+  {
+    "model": "products.product",
+    "pk": 10,
+    "fields": {
+      "category": 14,
+      "price": "2000.00",
+      "count": 100,
+      "date": "2026-02-27T09:00:00.000Z",
+      "title": "Защитное стекло для iPhone",
+      "discount": "0.00",
+      "description": "Закаленное стекло 9H для iPhone 15",
+      "fullDescription": "Прозрачное, ударопрочное, с олеофобным покрытием.",
+      "freeDelivery": false,
+      "is_limited": false,
+      "is_popular": true,
+      "purchases_count": 500,
+      "rating": "4.60"
+    }
+  }
+]

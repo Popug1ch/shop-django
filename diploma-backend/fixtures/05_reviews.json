@@ -1,0 +1,182 @@
+[
+  {
+    "model": "products.review",
+    "pk": 1,
+    "fields": {
+      "product": 1,
+      "author": "Иван Петров",
+      "email": "ivan@example.com",
+      "text": "Отличный ноутбук! Быстрый, экран яркий, игры идут на ультра.",
+      "rate": 5,
+      "date": "2026-03-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "products.review",
+    "pk": 2,
+    "fields": {
+      "product": 1,
+      "author": "Елена Смирнова",
+      "email": "elena@example.com",
+      "text": "Работает хорошо, но шумит под нагрузкой.",
+      "rate": 4,
+      "date": "2026-03-02T15:30:00Z"
+    }
+  },
+  {
+    "model": "products.review",
+    "pk": 3,
+    "fields": {
+      "product": 2,
+      "author": "Алексей Иванов",
+      "email": "alex@example.com",
+      "text": "Смартфон превосходный, камера шикарная, экран сочный.",
+      "rate": 5,
+      "date": "2026-03-01T14:20:00Z"
+    }
+  },
+  {
+    "model": "products.review",
+    "pk": 4,
+    "fields": {
+      "product": 2,
+      "author": "Мария Кузнецова",
+      "email": "maria@example.com",
+      "text": "Пришел с обновлением Android 14, летает. Батареи хватает на день.",
+      "rate": 5,
+      "date": "2026-03-02T09:45:00Z"
+    }
+  },
+  {
+    "model": "products.review",
+    "pk": 5,
+    "fields": {
+      "product": 2,
+      "author": "Дмитрий Орлов",
+      "email": "dmitry@example.com",
+      "text": "Цена кусается, но качество оправдывает.",
+      "rate": 4,
+      "date": "2026-03-03T11:10:00Z"
+    }
+  },
+  {
+    "model": "products.review",
+    "pk": 6,
+    "fields": {
+      "product": 3,
+      "author": "Анна Петрова",
+      "email": "anna@example.com",
+      "text": "Наушники супер! Шумоподавление отличное, звук чистый.",
+      "rate": 5,
+      "date": "2026-03-01T16:30:00Z"
+    }
+  },
+  {
+    "model": "products.review",
+    "pk": 7,
+    "fields": {
+      "product": 3,
+      "author": "Павел Соколов",
+      "email": "pavel@example.com",
+      "text": "Долго держат заряд, удобно в поездках.",
+      "rate": 5,
+      "date": "2026-03-02T10:15:00Z"
+    }
+  },
+  {
+    "model": "products.review",
+    "pk": 8,
+    "fields": {
+      "product": 4,
+      "author": "Иван Петров",
+      "email": "ivan@example.com",
+      "text": "iPad Pro — зверь! Для дизайна и видео идеален.",
+      "rate": 5,
+      "date": "2026-03-02T13:25:00Z"
+    }
+  },
+  {
+    "model": "products.review",
+    "pk": 9,
+    "fields": {
+      "product": 4,
+      "author": "Елена Смирнова",
+      "email": "elena@example.com",
+      "text": "Дорого, но стоит того. Экран невероятный.",
+      "rate": 5,
+      "date": "2026-03-03T08:50:00Z"
+    }
+  },
+  {
+    "model": "products.review",
+    "pk": 10,
+    "fields": {
+      "product": 5,
+      "author": "Алексей Иванов",
+      "email": "alex@example.com",
+      "text": "Apple Watch — полезная вещь, но батарея слабовата.",
+      "rate": 4,
+      "date": "2026-03-01T18:40:00Z"
+    }
+  },
+  {
+    "model": "products.review",
+    "pk": 11,
+    "fields": {
+      "product": 5,
+      "author": "Мария Кузнецова",
+      "email": "maria@example.com",
+      "text": "Удобно отслеживать активность, много циферблатов.",
+      "rate": 5,
+      "date": "2026-03-02T20:15:00Z"
+    }
+  },
+  {
+    "model": "products.review",
+    "pk": 12,
+    "fields": {
+      "product": 6,
+      "author": "Дмитрий Орлов",
+      "email": "dmitry@example.com",
+      "text": "Телевизор шикарен, OLED — это магия. Фильмы смотреть одно удовольствие.",
+      "rate": 5,
+      "date": "2026-03-03T19:00:00Z"
+    }
+  },
+  {
+    "model": "products.review",
+    "pk": 13,
+    "fields": {
+      "product": 7,
+      "author": "Анна Петрова",
+      "email": "anna@example.com",
+      "text": "Колонка громкая, звук насыщенный. Батарея долго держит.",
+      "rate": 5,
+      "date": "2026-03-02T22:10:00Z"
+    }
+  },
+  {
+    "model": "products.review",
+    "pk": 14,
+    "fields": {
+      "product": 8,
+      "author": "Павел Соколов",
+      "email": "pavel@example.com",
+      "text": "Монитор норм, цвета точные, но 60 Гц для игр маловато.",
+      "rate": 4,
+      "date": "2026-03-01T13:00:00Z"
+    }
+  },
+  {
+    "model": "products.review",
+    "pk": 15,
+    "fields": {
+      "product": 9,
+      "author": "Иван Петров",
+      "email": "ivan@example.com",
+      "text": "Компьютер просто огонь! Все летает, тихий.",
+      "rate": 5,
+      "date": "2026-03-04T10:30:00Z"
+    }
+  }
+]

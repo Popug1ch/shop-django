@@ -1,0 +1,50 @@
+[
+  {
+    "model": "products.tag",
+    "pk": 1,
+    "fields": {
+      "name": "Новинка",
+      "products": [2, 5, 6, 7]
+    }
+  },
+  {
+    "model": "products.tag",
+    "pk": 2,
+    "fields": {
+      "name": "Хит продаж",
+      "products": [1, 2, 3, 4, 7, 9]
+    }
+  },
+  {
+    "model": "products.tag",
+    "pk": 3,
+    "fields": {
+      "name": "Распродажа",
+      "products": [2, 5, 6, 8]
+    }
+  },
+  {
+    "model": "products.tag",
+    "pk": 4,
+    "fields": {
+      "name": "Рекомендуем",
+      "products": [1, 3, 4, 9, 10]
+    }
+  },
+  {
+    "model": "products.tag",
+    "pk": 5,
+    "fields": {
+      "name": "Акция",
+      "products": [2, 5, 6, 8]
+    }
+  },
+  {
+    "model": "products.tag",
+    "pk": 6,
+    "fields": {
+      "name": "Ограниченный тираж",
+      "products": [2, 5, 9]
+    }
+  }
+]

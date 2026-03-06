@@ -1,0 +1,155 @@
+[
+  {
+    "model": "products.category",
+    "pk": 1,
+    "fields": {
+      "title": "Электроника",
+      "image": "",
+      "parent": null
+    }
+  },
+  {
+    "model": "products.category",
+    "pk": 2,
+    "fields": {
+      "title": "Компьютеры",
+      "image": "",
+      "parent": null
+    }
+  },
+  {
+    "model": "products.category",
+    "pk": 3,
+    "fields": {
+      "title": "Смартфоны",
+      "image": "",
+      "parent": null
+    }
+  },
+  {
+    "model": "products.category",
+    "pk": 4,
+    "fields": {
+      "title": "Аксессуары",
+      "image": "",
+      "parent": null
+    }
+  },
+  {
+    "model": "products.category",
+    "pk": 5,
+    "fields": {
+      "title": "Бытовая техника",
+      "image": "",
+      "parent": null
+    }
+  },
+  {
+    "model": "products.category",
+    "pk": 6,
+    "fields": {
+      "title": "Телевизоры",
+      "image": "",
+      "parent": 1
+    }
+  },
+  {
+    "model": "products.category",
+    "pk": 7,
+    "fields": {
+      "title": "Аудиотехника",
+      "image": "",
+      "parent": 1
+    }
+  },
+  {
+    "model": "products.category",
+    "pk": 8,
+    "fields": {
+      "title": "Фототехника",
+      "image": "",
+      "parent": 1
+    }
+  },
+  {
+    "model": "products.category",
+    "pk": 9,
+    "fields": {
+      "title": "Ноутбуки",
+      "image": "",
+      "parent": 2
+    }
+  },
+  {
+    "model": "products.category",
+    "pk": 10,
+    "fields": {
+      "title": "ПК",
+      "image": "",
+      "parent": 2
+    }
+  },
+  {
+    "model": "products.category",
+    "pk": 11,
+    "fields": {
+      "title": "Мониторы",
+      "image": "",
+      "parent": 2
+    }
+  },
+  {
+    "model": "products.category",
+    "pk": 12,
+    "fields": {
+      "title": "Android",
+      "image": "",
+      "parent": 3
+    }
+  },
+  {
+    "model": "products.category",
+    "pk": 13,
+    "fields": {
+      "title": "iOS",
+      "image": "",
+      "parent": 3
+    }
+  },
+  {
+    "model": "products.category",
+    "pk": 14,
+    "fields": {
+      "title": "Аксессуары для телефонов",
+      "image": "",
+      "parent": 3
+    }
+  },
+  {
+    "model": "products.category",
+    "pk": 15,
+    "fields": {
+      "title": "Наушники",
+      "image": "",
+      "parent": 7
+    }
+  },
+  {
+    "model": "products.category",
+    "pk": 16,
+    "fields": {
+      "title": "Колонки",
+      "image": "",
+      "parent": 7
+    }
+  },
+  {
+    "model": "products.category",
+    "pk": 17,
+    "fields": {
+      "title": "Микрофоны",
+      "image": "",
+      "parent": 7
+    }
+  }
+]
